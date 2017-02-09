@@ -1,5 +1,8 @@
 # Assignment 3
 
+Name: Vinuthna Gummadi
+ClassID : 30
+
 1. Below are the designs of the website UI using WIREFRAME tool
 
 Home Page:
