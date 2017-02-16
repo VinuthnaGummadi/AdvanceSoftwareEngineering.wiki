@@ -36,6 +36,8 @@ home page: Shows list of popular movies released in 2017
 
 ![](https://github.com/VinuthnaGummadi/AdvanceSoftwareEngineering/blob/master/Assignments/Assignment4/documentation/homeScreen1.png)
 
+on scroll
+
 ![](https://github.com/VinuthnaGummadi/AdvanceSoftwareEngineering/blob/master/Assignments/Assignment4/documentation/homeScreen2.png)
 
 Search option: At least 4 characters should be typed, after 4 characters 
