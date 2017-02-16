@@ -4,6 +4,10 @@ Movie App: Created an android application which has registration and login pages
 
 Used TMDB API for the movies database, as this API will be used in the main project.
 
+Below is the wireframe diagram for the app:
+
+![](https://github.com/VinuthnaGummadi/AdvanceSoftwareEngineering/blob/master/Assignments/Assignment4/documentation/WireFrames.JPG)
+
 Below are the screenshots of the MovieApp:
 
 Landing page:
