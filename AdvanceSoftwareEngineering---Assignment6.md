@@ -35,13 +35,13 @@ Search for other UFO and hit it
 
 Spatial Audio implementation is handled in the background and when the target is hit. UFO sound and gun audio are used. Below are the code snippets
 
-![](https://github.com/VinuthnaGummadi/AdvanceSoftwareEngineering/blob/master/Assignments/Assignment6/documentation/Source1.jpg)
+![](https://github.com/VinuthnaGummadi/AdvanceSoftwareEngineering/blob/master/Assignments/Assignment6/documentation/Source1.JPG)
 
-![](https://github.com/VinuthnaGummadi/AdvanceSoftwareEngineering/blob/master/Assignments/Assignment6/documentation/Source2.jpg)
+![](https://github.com/VinuthnaGummadi/AdvanceSoftwareEngineering/blob/master/Assignments/Assignment6/documentation/Source2.JPG)
 
-![](https://github.com/VinuthnaGummadi/AdvanceSoftwareEngineering/blob/master/Assignments/Assignment6/documentation/Source3.jpg)
+![](https://github.com/VinuthnaGummadi/AdvanceSoftwareEngineering/blob/master/Assignments/Assignment6/documentation/Source3.JPG)
 
-![](https://github.com/VinuthnaGummadi/AdvanceSoftwareEngineering/blob/master/Assignments/Assignment6/documentation/Source4.jpg)
+![](https://github.com/VinuthnaGummadi/AdvanceSoftwareEngineering/blob/master/Assignments/Assignment6/documentation/Source4.JPG)
 
 On click of View Spatial Panorama:
 
@@ -61,11 +61,11 @@ Spatial Audio will be played on event , that is when the magnet is pulled. And o
 
 Code snippets:
 
-![](https://github.com/VinuthnaGummadi/AdvanceSoftwareEngineering/blob/master/Assignments/Assignment6/documentation/Source5.jpg)
+![](https://github.com/VinuthnaGummadi/AdvanceSoftwareEngineering/blob/master/Assignments/Assignment6/documentation/Source5.JPG)
 
-![](https://github.com/VinuthnaGummadi/AdvanceSoftwareEngineering/blob/master/Assignments/Assignment6/documentation/Source6.jpg)
+![](https://github.com/VinuthnaGummadi/AdvanceSoftwareEngineering/blob/master/Assignments/Assignment6/documentation/Source6.JPG)
 
-![](https://github.com/VinuthnaGummadi/AdvanceSoftwareEngineering/blob/master/Assignments/Assignment6/documentation/Source6.jpg)
+![](https://github.com/VinuthnaGummadi/AdvanceSoftwareEngineering/blob/master/Assignments/Assignment6/documentation/Source7.JPG)
 
 
 
