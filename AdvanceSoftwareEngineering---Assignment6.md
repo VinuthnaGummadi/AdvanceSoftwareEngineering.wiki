@@ -74,7 +74,7 @@
 
 ![](https://github.com/VinuthnaGummadi/AdvanceSoftwareEngineering/blob/master/Assignments/Assignment6/documentation/wear1.JPG)
 
-![](https://github.com/VinuthnaGummadi/AdvanceSoftwareEngineering/blob/master/Assignments/Assignment6/documentation/wear2.JPG)
+![](https://github.com/VinuthnaGummadi/AdvanceSoftwareEngineering/blob/master/Assignments/Assignment6/documentation/wear3.JPG)
 
 ![](https://github.com/VinuthnaGummadi/AdvanceSoftwareEngineering/blob/master/Assignments/Assignment6/documentation/wear4.JPG)
 
