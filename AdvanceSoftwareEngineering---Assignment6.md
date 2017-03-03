@@ -68,6 +68,23 @@ Code snippets:
 ![](https://github.com/VinuthnaGummadi/AdvanceSoftwareEngineering/blob/master/Assignments/Assignment6/documentation/Source7.JPG)
 
 
+2. Android Wear App:
+
+Created Android new wear face and location app. Deployed in simulator:
+
+![](https://github.com/VinuthnaGummadi/AdvanceSoftwareEngineering/blob/master/Assignments/Assignment6/documentation/wear1.JPG)
+
+![](https://github.com/VinuthnaGummadi/AdvanceSoftwareEngineering/blob/master/Assignments/Assignment6/documentation/wear2.JPG)
+
+![](https://github.com/VinuthnaGummadi/AdvanceSoftwareEngineering/blob/master/Assignments/Assignment6/documentation/wear4.JPG)
+
+![](https://github.com/VinuthnaGummadi/AdvanceSoftwareEngineering/blob/master/Assignments/Assignment6/documentation/wear5.JPG)
+
+![](https://github.com/VinuthnaGummadi/AdvanceSoftwareEngineering/blob/master/Assignments/Assignment6/documentation/wear6.JPG)
+
+![](https://github.com/VinuthnaGummadi/AdvanceSoftwareEngineering/blob/master/Assignments/Assignment6/documentation/wear7.JPG)
+
+
 
 
 
