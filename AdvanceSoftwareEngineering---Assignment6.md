@@ -15,7 +15,7 @@
 
 ![](https://github.com/VinuthnaGummadi/AdvanceSoftwareEngineering/blob/master/Assignments/Assignment6/documentation/3.png)
 
-### Cube Color and Cube coordinated has been changed for the look of an UFO.
+### Cube Color and Cube coordinates has been changed for the look of an UFO.
 
 ### On head tracking, and location of object, object color will be changed
 
