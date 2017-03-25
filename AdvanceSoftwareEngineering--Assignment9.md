@@ -55,8 +55,12 @@ and https://api.themoviedb.org/3/movie/'+movie[i].id+'?api_key=XXX
 
 ![](https://github.com/VinuthnaGummadi/AdvanceSoftwareEngineering/blob/master/Assignments/Assignment9/documentation/10.JPG)
 
+On scroll
+
 ![](https://github.com/VinuthnaGummadi/AdvanceSoftwareEngineering/blob/master/Assignments/Assignment9/documentation/11.JPG)
 
 ![](https://github.com/VinuthnaGummadi/AdvanceSoftwareEngineering/blob/master/Assignments/Assignment9/documentation/12.JPG)
+
+On click of movie:
 
 ![](https://github.com/VinuthnaGummadi/AdvanceSoftwareEngineering/blob/master/Assignments/Assignment9/documentation/13.JPG)
